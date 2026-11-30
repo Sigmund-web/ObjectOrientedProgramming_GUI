@@ -107,21 +107,41 @@ public class PracticeGUI {
         Addition.addActionListener(e -> {
             OperationLabel.setText("+");
             SelectedOperation[0] = "+";
+            Model.GenerateNumber();
+
+            Number1.setText(String.valueOf(Model.number1));
+            Number2.setText(String.valueOf(Model.number2));
+
         });
 
         Subtraction.addActionListener(e -> {
             OperationLabel.setText("-");
             SelectedOperation[0] = "-";
+            Model.GenerateNumber();
+
+            Number1.setText(String.valueOf(Model.number1));
+            Number2.setText(String.valueOf(Model.number2));
+
         });
 
         Multiplication.addActionListener(e -> {
             OperationLabel.setText("×");
             SelectedOperation[0] = "×";
+            Model.GenerateNumber();
+
+            Number1.setText(String.valueOf(Model.number1));
+            Number2.setText(String.valueOf(Model.number2));
+
         });
 
         Division.addActionListener(e -> {
             OperationLabel.setText("÷");
             SelectedOperation[0] = "÷";
+            Model.GenerateNumber();
+
+            Number1.setText(String.valueOf(Model.number1));
+            Number2.setText(String.valueOf(Model.number2));
+
         });
         // RESULT
         JPanel ResultPanel = new JPanel();
