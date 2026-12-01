@@ -1,8 +1,8 @@
 import java.util.Random;
 
 public class ArithmeticModel {
-   
-    Random randomNumber = new Random();
+
+   static  Random randomNumber = new Random();
 
     int number1;
     int number2;
@@ -14,7 +14,7 @@ public class ArithmeticModel {
 
     }
 
-    public static int CalculateAnswer(int number1, int number2, String operation) {
+    public static  int CalculateAnswer(int number1, int number2, String operation) {
 
         switch (operation) {
 
@@ -22,6 +22,17 @@ public class ArithmeticModel {
                 return number1 + number2;
 
             case "-":
+
+                if (number1 < number2) {
+
+                    number2 = number1;
+
+                    do {
+                        number1 = randomNumber.nextInt(100) + 1;
+                    } while (number1 <= number2);
+
+                }
+
                 return number1 - number2;
 
             case "×":
@@ -34,5 +45,4 @@ public class ArithmeticModel {
                 return 0;
         }
     }
-
 }
